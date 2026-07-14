@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Test artifacts
+test_data_tmp/
+
+# Data backups (keep the folder, ignore generated backup files)
+data/backup/*.json
+!data/backup/.gitkeep

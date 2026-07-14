@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Python Crash Course",
+    "author": "Eric Matthes",
+    "isbn": "9781593279288",
+    "year": 2019,
+    "available": true,
+    "borrowed_by": null,
+    "due_date": null,
+    "date_added": "2026-07-14"
+  },
+  {
+    "title": "Automate the Boring Stuff with Python",
+    "author": "Al Sweigart",
+    "isbn": "9781593275990",
+    "year": 2015,
+    "available": false,
+    "borrowed_by": "MEM001",
+    "due_date": "2026-07-11",
+    "date_added": "2026-07-14"
+  },
+  {
+    "title": "Fluent Python",
+    "author": "Luciano Ramalho",
+    "isbn": "9781491946008",
+    "year": 2022,
+    "available": true,
+    "borrowed_by": null,
+    "due_date": null,
+    "date_added": "2026-07-14"
+  },
+  {
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isbn": "9780132350884",
+    "year": 2008,
+    "available": false,
+    "borrowed_by": "MEM002",
+    "due_date": "2026-07-28",
+    "date_added": "2026-07-14"
+  },
+  {
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "isbn": "9780135957059",
+    "year": 2019,
+    "available": true,
+    "borrowed_by": null,
+    "due_date": null,
+    "date_added": "2026-07-14"
+  },
+  {
+    "title": "Rich daddy and poor daddy",
+    "author": "Aaditya Mishra",
+    "isbn": "0",
+    "year": null,
+    "available": true,
+    "borrowed_by": null,
+    "due_date": null,
+    "date_added": "2026-07-14"
+  }
+]

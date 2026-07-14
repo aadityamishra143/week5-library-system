@@ -1,0 +1,27 @@
+[
+  {
+    "name": "John Doe",
+    "member_id": "MEM001",
+    "borrowed_books": [
+      "9781593275990"
+    ],
+    "max_books": 5,
+    "date_joined": "2026-07-14"
+  },
+  {
+    "name": "Jane Smith",
+    "member_id": "MEM002",
+    "borrowed_books": [
+      "9780132350884"
+    ],
+    "max_books": 5,
+    "date_joined": "2026-07-14"
+  },
+  {
+    "name": "Alice Johnson",
+    "member_id": "MEM003",
+    "borrowed_books": [],
+    "max_books": 5,
+    "date_joined": "2026-07-14"
+  }
+]

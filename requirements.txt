@@ -1,0 +1,6 @@
+# Library Management System
+# This project uses only the Python standard library
+# (json, os, shutil, datetime, unittest), so there are
+# no third-party dependencies to install.
+#
+# Requires: Python 3.8+
